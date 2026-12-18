@@ -71,4 +71,5 @@ We may update this Privacy Policy periodically to reflect changes in legal requi
 ## 9. Contact Us
 If you have any questions, feedback, or account/data deletion requests regarding this Privacy Policy or DeutschLernen, please contact:
 - **Developer:** Anatoliy Strelnyk
+- **Email:** anatoly.strelnick@gmail.com
 - **Support & Deletion Requests:** https://github.com/astrelnick/PrivacyPolicy/issues
