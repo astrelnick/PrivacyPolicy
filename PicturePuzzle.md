@@ -26,7 +26,7 @@ To save you from having to reconfigure the app every time you play, PicturePuzzl
 
 This data never leaves your device and is never uploaded to any server.
 
-### B. Custom Photo Uploads ("Upload Photo")
+### B. Custom Local Photos ("Try with My Photo")
 PicturePuzzle lets you optionally choose an image from your device to turn into a jigsaw puzzle using your operating system's standard photo/file picker:
 - **100% On-Device Processing:** The selected image is loaded temporarily in your device's local memory (RAM) solely to slice and display puzzle pieces on your screen.
 - **Never Uploaded or Shared:** Your photos are **never** uploaded, transmitted over the internet, saved to any external server, or shared with third parties.
@@ -38,7 +38,7 @@ All background melodies and sound effects are generated locally on your device u
 ## 4. Device Permissions
 PicturePuzzle requests only the minimal platform permissions required to run:
 - **`android.permission.INTERNET`**: Standard WebView runtime permission included by the Capacitor Android framework. The app works fully offline with its bundled puzzle pictures and synthesized audio and does not transmit user data.
-- **System Photo/File Picker (User-Initiated Only):** Accessed only if and when you explicitly tap **"Upload Photo"** to choose a single image from your device. The app does not browse or scan your photo library in the background.
+- **System Photo/File Picker (User-Initiated Only):** Accessed only if and when you explicitly tap **"Try with My Photo"** to choose a single image from your device. The app does not browse or scan your photo library in the background.
 
 ## 5. Children's Privacy (COPPA, GDPR & Google Play Families Policy)
 PicturePuzzle is designed to be safe for children and families of all ages:
