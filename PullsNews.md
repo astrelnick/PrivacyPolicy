@@ -4,7 +4,7 @@
 Thank you for choosing **PulseNews** ("we", "our", or "us"). We are committed to respecting and protecting your privacy. This Privacy Policy explains how the **PulseNews** web application (`https://a-pulse-news.web.app`) and Android application (`com.anatoliys.pullsnews`) collect, use, protect, and delete information when you use our services.
 
 ## 1. Overview and Core Principles
-**PulseNews is designed with privacy-first principles.** The app visualizes daily multi-category news sentiment and provides bilingual/multilingual summaries (`EN`, `UA`, `DE`, `RU`) with transparent drill-down into underlying news items.
+**PulseNews is designed with privacy-first principles.** The app visualizes daily multi-category news sentiment and provides multilingual summaries (`EN`, `UA`, `DE`, `RU`, `ES`, `PT`) with transparent drill-down into underlying news items.
 - You can view the global news pulse, daily summaries, and raw story scores **without registering an account**.
 - We do **not** sell, rent, or trade your personal information.
 - We do **not** display third-party advertisements or integrate ad-tracking SDKs.
@@ -16,7 +16,7 @@ Thank you for choosing **PulseNews** ("we", "our", or "us"). We are committed to
 Signing in is completely optional. If you choose to **Sign in with Google**, Google Firebase Authentication processes your Google account identifier (UID), display name, email address, and profile photo URL solely to authenticate your session and synchronize your personal PulseNews preferences across devices.
 
 ### B. User Preferences & Local Storage
-- **Local Device Storage (`localStorage`):** Your selected display language (`EN`, `UA`, `DE`, `RU`), theme preference (`dark` / `light`), selected news categories (defaulting before sign-in to `World`, `Business`, `Tech`, `AI`, `Europe`, `Germany`; other topics including `Ukraine`, `Nation`, `Science`, `Health`, `Entertainment`, `Sports`, and extended topics are opt-in), timeline range (`timeRange`: `1W`, `1M`, `6M` default, `1Y`, `ALL`), and a local cache of public news snapshots are stored privately on your device. Before you sign in, changes apply only on that device and are never shared with other users.
+- **Local Device Storage (`localStorage`):** Your selected display language (`EN`, `UA`, `DE`, `RU`, `ES`, `PT`), theme preference (`dark` / `light`), selected news categories (defaulting before sign-in to `World`, `Business`, `Tech`, `AI`, `Europe`, `Germany`; other topics including `Ukraine`, `Nation`, `Science`, `Health`, `Entertainment`, `Sports`, and extended topics are opt-in), timeline range (`timeRange`: `1W`, `1M`, `6M` default, `1Y`, `ALL`), and a local cache of public news snapshots are stored privately on your device. Before you sign in, changes apply only on that device and are never shared with other users.
 - **Personal Cloud Preferences (Google Cloud Firestore):** When you are signed in with Google, your preferences (`selectedCategories`, `language`, `theme`, `timeRange`, `updatedAt`) are stored in Google Cloud Firestore strictly scoped to your authenticated user ID (`/users/{userId}/pulse_news_preferences/default`). Server-side Firebase Security Rules prevent any other user from reading or modifying your preferences.
 
 ### C. Public News Content, Snapshots & Retention
