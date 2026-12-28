@@ -1,5 +1,5 @@
 # Privacy Policy for PulseNews (a-pulse-news)
-**Last Updated:** December 27, 2026
+**Last Updated:** December 28, 2026
 
 Thank you for choosing **PulseNews** ("we", "our", or "us"). We are committed to respecting and protecting your privacy. This Privacy Policy explains how the **PulseNews** web application (`https://a-pulse-news.web.app`) and Android application (`com.anatoliys.pullsnews`) collect, use, protect, and delete information when you use our services.
 
@@ -33,7 +33,7 @@ If you separately configure news language preferences via our Telegram bot comma
 - PulseNews does **not** access your GPS location, contacts, microphone, camera, call logs, calendar, or SMS.
 
 ## 4. Third-Party Service Providers
-- **Google Firebase & Google Cloud (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Hosting):** Provides optional Google Sign-In, cloud preference storage, public read-only gzipped news snapshots (`us-central1`), automated hourly news processing, and web hosting (`https://firebase.google.com/support/privacy`).
+- **Google Firebase & Google Cloud (Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Hosting):** Provides optional Google Sign-In, cloud preference storage, public read-only gzipped news snapshots (`us-central1`), automated scheduled news processing (every 2 hours during daytime, 06:05–22:05 Europe/Berlin), and web hosting (`https://firebase.google.com/support/privacy`).
 - **Google News RSS:** Used on our backend to fetch public news headlines and metadata.
 - **Third-Party News Publishers:** External links inside the raw story view lead directly to third-party news sites. We do not control their content or privacy practices.
 - **No Advertising or Cross-App Tracking:** Zero ad networks and zero cross-app behavioral tracking SDKs.

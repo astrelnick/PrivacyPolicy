@@ -1,5 +1,5 @@
 # Privacy Policy for Guitar Tutor
-**Last Updated:** November 5, 2026
+**Last Updated:** December 28, 2026
 
 Thank you for choosing **Guitar Tutor** ("we", "our", or "us"). We are committed to respecting and protecting your privacy. This Privacy Policy explains how our mobile application (*Guitar Tutor*) handles information when you use our services.
 
@@ -14,7 +14,7 @@ We do **not** collect, sell, rent, or trade your personally identifiable informa
 We **do not** collect any personally identifiable information (PII) such as your name, email address, phone number, contacts, financial information, or government identification. You can use all features of the application without registering an account.
 
 ### B. Practice Progress and Local Data
-Your practice statistics, daily practice goals, minutes practiced today, completed lesson list, and user preferences (such as interface language: English, Ukrainian, German, or Russian) are stored **locally on your device** (using device local storage / `localStorage`). This data remains on your device and is never uploaded to any external server.
+Your practice statistics, daily practice goals, minutes practiced today, completed lesson list, and user preferences (such as interface language: English, Ukrainian, German, Russian, or Portuguese; dark/light theme) are stored **locally on your device** (using device local storage / `localStorage`). This data remains on your device and is never uploaded to any external server.
 
 ### C. Microphone and Audio Processing (`RECORD_AUDIO`)
 Guitar Tutor requests access to your device's microphone solely for:
@@ -56,3 +56,5 @@ We may update our Privacy Policy periodically to reflect changes in legal requir
 If you have any questions, feedback, or concerns regarding this Privacy Policy, our practices, or the testing program, please reach out to us:
 
 - **Developer:** Anatoliy Strelnyk
+- **Email:** anatoly.strelnick@gmail.com
+- **Support & Deletion Requests:** https://github.com/astrelnick/PrivacyPolicy/issues

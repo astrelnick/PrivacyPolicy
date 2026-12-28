@@ -1,5 +1,5 @@
 # Privacy Policy, Health Disclaimer & Terms of Service
-**Last Updated:** November 5, 2026
+**Last Updated:** December 28, 2026
 
 **Application:** Apnea Stopwatch ("the Application", "the App", "we", "us", "our")  
 
@@ -48,21 +48,23 @@ The developer does **NOT** warrant or guarantee that:
    * Any bodily injury, medical emergency, or death resulting from your practice of breath-hold exercises.
 
 ## 6. PRIVACY POLICY & DATA COLLECTION
-We respect your personal privacy.
+We respect your personal privacy. We do **not** sell, rent, or trade your personal information, and we do **not** display third-party advertisements or integrate ad-tracking SDKs.
 
-### A. Information We Do NOT Collect
-* We do **not** collect, store, transmit, sell, or share any Personally Identifiable Information (PII).
-* We do **not** collect location data, biometric data, or analytics tracking information.
-* We do **not** use third-party tracking or advertising SDKs.
+### A. Optional Google Sign-In & Cloud Sync (Firebase)
+* You can use the stopwatch, apnea (O2/CO2), gymnastics, and plank timer modes without registering an account.
+* If you choose to **Sign in with Google**, Google Firebase Authentication processes your UID, display name, email address, and profile photo URL solely to authenticate your session and synchronize your personal training data across devices.
+* When signed in, your training profile, active training plans, workout/apnea session logs, and AI Coach adaptations (`training_profile`, `training_plans`, `workout_sessions`, `apnea_sessions`, `coach_adaptations`) are stored in **Google Cloud Firestore** strictly scoped to your user ID (`/users/{userId}`). Firebase Security Rules prevent other users from reading or modifying your data.
 
-### B. Local Data Storage
-* All user configurations (e.g., customized base stop durations, breathing intervals, step function settings, and training mode selections) are stored **exclusively on your local device** using your device's internal storage (`localStorage`).
-* If you uninstall or clear the data of the Application, these local settings will be permanently erased.
+### B. Local Data Storage & Optional AI Coach (BYO Gemini Key)
+* User preferences (interface language: English, Russian, Ukrainian, or German; dark/light theme; timer durations, intervals, and mode selections) and your optional personal Google Gemini API key are stored **locally on your device** (`localStorage`).
+* If you supply your own Gemini API key and use the optional **AI Coach**, your workout prompt/summary is sent directly over HTTPS from your device to Google's Gemini API (`generativelanguage.googleapis.com`) under Google's privacy policy (`https://policies.google.com/privacy`).
+* Uninstalling or clearing app/browser data permanently removes all locally stored settings and session caches. To delete cloud-synced data or request account deletion, contact us below (processed within 14 days).
 
 ### C. Device Permissions
-The Application requests only the minimal necessary permissions to function:
-* **VIBRATION (`android.permission.VIBRATE`):** Used solely to provide tactile interval cues and target alerts.
-* **WAKE LOCK (`android.permission.WAKE_LOCK`):** Used solely to prevent the screen from turning off while a timer or workout session is active.
+The Android Application requests only the minimal necessary permissions to function:
+* **`android.permission.INTERNET`:** Required for optional Google Sign-In, Firestore cloud sync, and user-initiated AI Coach requests over HTTPS.
+* **`android.permission.ACCESS_NETWORK_STATE`:** Used to check connectivity status for optional cloud sync.
+* **`android.permission.WAKE_LOCK`:** Used solely to prevent the screen from turning off while a timer or workout session is active.
 
 ## 7. AGE RESTRICTION & TARGET AUDIENCE
 This Application and its breath-hold training features are intended solely for individuals aged **18 years or older** (or the age of majority in your jurisdiction). Minors must not use the O2/CO2 training features without express parental consent and continuous adult supervision.
@@ -74,3 +76,5 @@ By installing, accessing, or using the Application, you signify your full agreem
 If you have questions, feedback, or concerns regarding this policy, testing, or the application, please reach out to the developer:
 
 * **Developer:** Anatoliy Strelnyk
+* **Email:** anatoly.strelnick@gmail.com
+* **Support & Deletion Requests:** https://github.com/astrelnick/PrivacyPolicy/issues

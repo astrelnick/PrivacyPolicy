@@ -1,5 +1,5 @@
 # Privacy Policy for PicturePuzzle
-**Last Updated:** December 18, 2026
+**Last Updated:** December 28, 2026
 
 Thank you for choosing **PicturePuzzle** ("we", "our", or "us"). We are committed to respecting and protecting the privacy of children, parents, and all users. This Privacy Policy explains how our mobile and web application (*PicturePuzzle*) handles information when you use the app.
 
@@ -61,3 +61,5 @@ We may update this Privacy Policy from time to time to reflect changes in legal 
 If you have any questions, feedback, or concerns regarding this Privacy Policy or the PicturePuzzle application, please contact the developer:
 
 - **Developer:** Anatoliy Strelnyk
+- **Email:** anatoly.strelnick@gmail.com
+- **Support & Deletion Requests:** https://github.com/astrelnick/PrivacyPolicy/issues

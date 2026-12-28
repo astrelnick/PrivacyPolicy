@@ -1,5 +1,5 @@
 # Privacy Policy for DeutschLernen
-**Last Updated:** December 7, 2026
+**Last Updated:** December 28, 2026
 
 Thank you for choosing **DeutschLernen** ("we", "our", or "us"). We are committed to respecting and protecting your privacy. This Privacy Policy explains how our Android mobile application (package ID `com.anatoliys.deutschlernen`) and web application (`https://ein-deutsch-lernen.web.app`) collect, use, protect, and delete information when you use our services.
 
@@ -16,8 +16,9 @@ Thank you for choosing **DeutschLernen** ("we", "our", or "us"). We are committe
 You can browse vocabulary, strong verbs, grammar guides, and exam prep materials without creating an account. If you choose to **Sign in with Google**, Google Firebase Authentication processes your Google account identifier (UID), display name, email address, and profile photo URL strictly to authenticate your session and synchronize your personal spaced-repetition progress across your devices.
 
 ### B. Learning Progress, Cloud Sync, and Local Preferences
-- **Local Device Storage (`localStorage`):** Your app preferences (selected UI language: English, German, Ukrainian, Russian, or Turkish; dark/light theme; exam level: B1 or B2), offline caches of educational materials, and your optional personal Gemini API key are stored **locally on your device** (administrator accounts may optionally synchronize settings across their own devices).
-- **Personal Cloud Progress (Google Cloud Firestore):** When you are signed in with Google, your word and grammar spaced-repetition history (`word_survey_history`, `grammar_survey_history`) and selected AI model preference are stored in Google Cloud Firestore scoped strictly to your authenticated user ID (`/users/{userId}`). Firebase security rules prevent any other user from reading or modifying your personal progress.
+- **Local Device Storage (`localStorage`):** Your app preferences (selected UI language: English, German, Ukrainian, Russian, Turkish, or Portuguese; dark/light theme; exam level: B1 or B2; daily plan preset), offline caches of educational materials, and your optional personal Gemini API key are stored **locally on your device** (administrator accounts may optionally synchronize settings across their own devices).
+- **Personal Cloud Progress (Google Cloud Firestore):** When you are signed in with Google, your word and grammar spaced-repetition history (`word_survey_history`, `grammar_survey_history`), verb-case history (`verb_case_history`), saved favorite sentences (`favorite_sentences`), daily practice progress (`daily_practice`), and selected AI model preference are stored in Google Cloud Firestore scoped strictly to your authenticated user ID (`/users/{userId}`). Firebase security rules prevent any other user from reading or modifying your personal progress.
+- **Operational Crash Telemetry (`app_error_events`):** If the app encounters an unexpected crash or unhandled runtime error, a daily-deduplicated technical error report (error name/message, stack trace, page URL, browser/WebView user agent, and app version — no personal email or study history) is sent to our backend `reportAppError` Cloud Function to help diagnose bugs.
 - **Shared Educational Content:** When signed in, vocabulary items or pregenerated AI practice exercises you voluntarily save are added to the shared study catalog so learners can study from them. Shared catalog items do not publicly display your name, email address, or profile photo.
 
 ### C. Audio, Text-to-Speech (TTS), and Microphone Usage (`RECORD_AUDIO`)
@@ -55,7 +56,7 @@ You can permanently delete your account and all associated personal cloud data a
 3. Tap **Delete Account & Data** and tap **Confirm Delete**.
 
 **What happens immediately upon confirmation:**
-- **Deleted Immediately:** All personal study progress and settings documents under `/users/{userId}` in Cloud Firestore (`word_survey_history`, `grammar_survey_history`, `en_word_survey_history`, `en_grammar_survey_history`, and personal `settings`), your Firebase Authentication user record (UID, email, display name, profile photo link), and your user-scoped local caches are permanently deleted, and you are automatically signed out.
+- **Deleted Immediately:** All personal study progress and settings documents under `/users/{userId}` in Cloud Firestore (`word_survey_history`, `grammar_survey_history`, `verb_case_history`, `favorite_sentences`, `daily_practice`, `en_word_survey_history`, `en_grammar_survey_history`, `en_favorite_sentences`, `en_daily_practice`, and personal `settings`), your Firebase Authentication user record (UID, email, display name, profile photo link), and your user-scoped local caches are permanently deleted, and you are automatically signed out.
 - **What Is Retained:** Any non-personal vocabulary entries or pregenerated study examples previously contributed to the shared educational catalog remain available as anonymous study material (containing no personal identifiers such as your name or email).
 
 ### B. Local Data Removal & Manual Deletion Requests
