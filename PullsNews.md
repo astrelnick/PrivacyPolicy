@@ -1,5 +1,5 @@
 # Privacy Policy for PulseNews (a-pulse-news)
-**Last Updated:** December 28, 2026
+**Last Updated:** December 29, 2026
 
 Thank you for choosing **PulseNews** ("we", "our", or "us"). We are committed to respecting and protecting your privacy. This Privacy Policy explains how the **PulseNews** web application (`https://a-pulse-news.web.app`) and Android application (`com.anatoliys.pullsnews`) collect, use, protect, and delete information when you use our services.
 
@@ -27,8 +27,12 @@ Aggregated news summaries, sentiment scores, category metadata, and translated r
 ### D. Optional Telegram Digest Preferences
 If you separately configure news language preferences via our Telegram bot command (`/news_lang`), only your Telegram chat ID and selected language code (`uk`, `en`, `de`, `ru`, `both`) are stored in private server-side storage (`telegram_chat_settings`). This collection is never publicly readable by web or mobile clients.
 
+### E. Android Push Notifications (Firebase Cloud Messaging)
+On the **Android app only** (not used on the web app), if you grant the Android notification permission, we register a Firebase Cloud Messaging (FCM) device token along with your selected news categories and display language in Firestore (`pulsenews_push_tokens/{sha256Hash}`). This collection is **write-only from clients** (no public or cross-user read/list access) and is used solely by our backend Cloud Function to send up to **2 unique high-impact news alerts** (`|score| >= 0.5`) matching your selected categories after each daytime news wave. A rolling 48-hour list of already-notified story headlines (`notified_entries`) is stored on that server-side document solely to prevent duplicate notifications. You can disable notifications at any time in your Android OS app settings, and invalid/uninstalled device tokens are automatically deleted by the backend.
+
 ## 3. Permissions (Web & Android App)
 - **`android.permission.INTERNET` (Android):** Required to load public news pulse data and snapshots over HTTPS and, if you sign in, synchronize your preferences with Firebase.
+- **`android.permission.POST_NOTIFICATIONS` (Android 13+):** Optional permission used solely to deliver top high-impact news alerts from your selected categories via Firebase Cloud Messaging. Not requested on the web app.
 - **Text-to-Speech Package Visibility (`<queries>` → `android.intent.action.TTS_SERVICE`, Android 11+):** Used solely to let your device's built-in Text-to-Speech (TTS) engine read public news summaries aloud in your chosen language. Speech playback happens via your device/browser TTS engine; PulseNews does not record audio or access your microphone.
 - PulseNews does **not** access your GPS location, contacts, microphone, camera, call logs, calendar, or SMS.
 
@@ -69,4 +73,5 @@ We may update this Privacy Policy periodically to reflect new features or legal 
 If you have questions, feedback, or deletion requests regarding this Privacy Policy or PulseNews, please contact:
 - **Developer:** Anatoliy Strelnyk
 - **Email:** anatoly.strelnick@gmail.com
+- **Contact Page:** https://a-pulse-news.web.app/contact
 - **Support & Deletion Requests:** https://github.com/astrelnick/PrivacyPolicy/issues
