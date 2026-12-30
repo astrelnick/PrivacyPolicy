@@ -89,3 +89,19 @@ If you have questions, feedback, or concerns regarding this policy, testing, or 
 * **Developer:** Anatoliy Strelnyk
 * **Email:** anatoly.strelnick@gmail.com
 * **Support & Deletion Requests:** https://github.com/astrelnick/PrivacyPolicy/issues
+
+## 10. ACCOUNT & DATA DELETION
+If you signed in to **Apnea Stopwatch** (developer: **Anatoliy Strelnyk**) with Google and would like to permanently delete your account and all cloud-synced data:
+
+### Steps to Request Account Deletion
+1. Send an email to **anatoly.strelnick@gmail.com** with the subject **`Apnea Stopwatch – Account Deletion Request`** from the Google email address linked to your account (or open a request at https://github.com/astrelnick/PrivacyPolicy/issues stating your app name **Apnea Stopwatch** and account email).
+2. We will verify ownership of the account and permanently delete your account and associated cloud data within **14 days**.
+3. To remove **locally stored** data on your device immediately, clear the app's storage in Android Settings or uninstall **Apnea Stopwatch**.
+
+### Data Deleted vs. Kept
+* **Deleted permanently:**
+  * Your **Firebase Authentication** account (UID, name, email address, profile photo URL).
+  * All **Google Cloud Firestore** documents under your user ID (`/users/{userId}`), including `training_profile` (age, height, weight, sleep hours, schedule & timer settings), `training_plans`, `workout_sessions`, `apnea_sessions`, `activity_sessions`, `coach_adaptations`, and `settings/gemini` (if synced).
+* **Data kept & retention period:**
+  * **No** personal or fitness data is retained after deletion is completed.
+  * Processing time / maximum retention after receiving your request: **up to 14 days** (standard encrypted cloud backup cycles expire automatically per Google Cloud's default policies).
