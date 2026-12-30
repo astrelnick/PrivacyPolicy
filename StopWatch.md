@@ -1,5 +1,5 @@
 # Privacy Policy, Health Disclaimer & Terms of Service
-**Last Updated:** December 28, 2026
+**Last Updated:** December 30, 2026
 
 **Application:** Apnea Stopwatch ("the Application", "the App", "we", "us", "our")  
 
@@ -19,10 +19,11 @@ The Apnea, O2 (Oxygen Tolerance), and CO2 (Carbon Dioxide Tolerance) training fe
 3. **NEVER PRACTICE ALONE:** You should always perform apnea training under the direct supervision of a trained spotter or safety partner who is aware of your activity and trained in first aid.
 4. **DO NOT USE WHILE OPERATING MACHINERY:** Never use this Application while driving, cycling, operating machinery, or engaging in any activity where sudden dizziness or loss of consciousness could cause injury or death.
 
-## 2. MEDICAL DISCLAIMER (NOT MEDICAL ADVICE)
-1. This Application is strictly an informational, educational, and timing utility tool. It is **NOT a medical device**, nor does it provide medical, therapeutic, or health advice.
-2. You must consult a qualified physician or healthcare professional before beginning any breath-holding, hypoxic, hypercapnic, or intensive athletic training, especially if you have pre-existing cardiovascular conditions, respiratory issues, epilepsy, hypertension, or are pregnant.
-3. If you experience dizziness, chest pain, tingling, shortness of breath, or any abnormal symptoms, stop immediately and seek medical attention.
+## 2. MEDICAL & FITNESS ESTIMATION DISCLAIMER (NOT MEDICAL ADVICE)
+1. This Application is strictly an informational, educational, activity-logging, and timing utility tool. It is **NOT a medical device**, nor does it provide medical, diagnostic, therapeutic, or clinical health advice.
+2. Any **calorie burn estimates** (calculated from standard Compendium MET values and the Mifflin-St Jeor equation using optional user-entered age, height, and weight), **daily/weekly sleep–activity balance charts**, **estimated fat-equivalent values**, and **general public-health reference percentages** (such as World Health Organization general adult guidelines of 150–300 min/week moderate aerobic activity and strength training) are **approximate informational estimates only**. They are not personalized medical prescriptions or clinical assessments.
+3. You must consult a qualified physician or healthcare professional before beginning any breath-holding, hypoxic, hypercapnic, or intensive athletic training, especially if you have pre-existing cardiovascular conditions, respiratory issues, epilepsy, hypertension, or are pregnant.
+4. If you experience dizziness, chest pain, tingling, shortness of breath, or any abnormal symptoms, stop immediately and seek medical attention.
 
 ## 3. VOLUNTARY ASSUMPTION OF RISK
 By downloading, installing, or using this Application, you explicitly acknowledge and agree that:
@@ -51,14 +52,24 @@ The developer does **NOT** warrant or guarantee that:
 We respect your personal privacy. We do **not** sell, rent, or trade your personal information, and we do **not** display third-party advertisements or integrate ad-tracking SDKs.
 
 ### A. Optional Google Sign-In & Cloud Sync (Firebase)
-* You can use the stopwatch, apnea (O2/CO2), gymnastics, and plank timer modes without registering an account.
-* If you choose to **Sign in with Google**, Google Firebase Authentication processes your UID, display name, email address, and profile photo URL solely to authenticate your session and synchronize your personal training data across devices.
-* When signed in, your training profile, active training plans, workout/apnea session logs, and AI Coach adaptations (`training_profile`, `training_plans`, `workout_sessions`, `apnea_sessions`, `coach_adaptations`) are stored in **Google Cloud Firestore** strictly scoped to your user ID (`/users/{userId}`). Firebase Security Rules prevent other users from reading or modifying your data.
+* You can use the stopwatch, apnea (O2/CO2), pull/push workout, gymnastics, plank, walking, running, and swimming log features without registering an account (data stays locally on your device).
+* If you choose to **Sign in with Google**, Google Firebase Authentication processes your **UID, display name, email address, and profile photo URL** solely to authenticate your session and synchronize your personal training history across devices.
+* When signed in, your **historical training and fitness activity data** are stored in **Google Cloud Firestore** strictly scoped to your user ID (`/users/{userId}`):
+  * **`training_profile`:** Optional self-entered body and schedule parameters used solely for calorie estimates, daily balance bars, and timers (`age`, `heightCm`, `weightKg`, `sleepHoursPerDay`, preferred training days, default durations, and pace settings).
+  * **`training_plans`:** Active and customized workout plans (e.g., Pull/Push multi-week program).
+  * **`workout_sessions`:** Historical Pull/Push workout dates, status, total duration, and per-round reps/durations.
+  * **`apnea_sessions`:** Historical CO2/O2 breath-hold session dates, mode, level, total duration, best hold, and per-lap target/actual durations.
+  * **`activity_sessions`:** Historical Gymnastics, Plank, Walking, Running, and Swimming/Pool logs (dates, durations, status, and optional 4-part pool hour splits).
+  * **`coach_adaptations`:** Optional AI Coach adjustment history generated at your request.
+  * **`settings/gemini`:** Optional user-supplied Google Gemini API key and preferred model name if you choose to sync it across your own signed-in devices.
+* Firebase Security Rules strictly restrict access so no other user can read or modify your `/users/{userId}` documents. Data is transmitted over **HTTPS/TLS** (encrypted in transit) and stored in Google Cloud Firestore (encrypted at rest by Google Cloud).
 
-### B. Local Data Storage & Optional AI Coach (BYO Gemini Key)
-* User preferences (interface language: English, Russian, Ukrainian, or German; dark/light theme; timer durations, intervals, and mode selections) and your optional personal Google Gemini API key are stored **locally on your device** (`localStorage`).
+### B. Local Data Storage, Audio & Optional AI Coach (BYO Gemini Key)
+* User preferences (interface language: English, Russian, Ukrainian, or German; timer mode, animation style, and workout/apnea durations), cached historical sessions, and your optional personal Google Gemini API key are stored **locally on your device** (`localStorage`) for offline use and fast startup.
+* **Audio:** Mechanical button clicks, countdown tones, and optional voice prompts (TTS) are **playback-only**. The App **never** accesses your microphone or records audio.
 * If you supply your own Gemini API key and use the optional **AI Coach**, your workout prompt/summary is sent directly over HTTPS from your device to Google's Gemini API (`generativelanguage.googleapis.com`) under Google's privacy policy (`https://policies.google.com/privacy`).
-* Uninstalling or clearing app/browser data permanently removes all locally stored settings and session caches. To delete cloud-synced data or request account deletion, contact us below (processed within 14 days).
+* **No Ads, No Data Selling:** We do **not** sell, rent, or trade your personal or fitness data to third parties, and we do **not** use advertising or cross-app tracking SDKs.
+* **Data Retention & Deletion:** Uninstalling or clearing app/browser data permanently removes all locally stored settings and cached session history. To delete your cloud-synced account and all Firestore records (`/users/{userId}`), submit a deletion request via our contact email or GitHub Issues link below (processed within 14 days).
 
 ### C. Device Permissions
 The Android Application requests only the minimal necessary permissions to function:
